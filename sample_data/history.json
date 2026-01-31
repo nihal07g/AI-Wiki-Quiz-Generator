@@ -1,0 +1,131 @@
+[
+    {
+        "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+        "title": "Alan Turing",
+        "summary": "Alan Turing (1912\u20131954) was an English mathematician and the father of theoretical computer science, noted for formalizing computation with the Turing machine. During World War II, he was a pivotal cryptanalyst at Bletchley Park, leading Hut 8 and improving the Polish bomba technique to break German naval ciphers, contributing significantly to the Allied victory. Post-war, he designed the Automatic Computing Engine (ACE) and pioneered work in mathematical biology, predicting oscillating chemical reactions. Despite his achievements, his life ended tragically following his 1952 prosecution for homosexual acts. His legacy, initially obscured by secrecy, is now celebrated, marked by a 2013 royal pardon and his portrait on the Bank of England \u00a350 note.",
+        "key_entities": {
+            "people": [
+                "Alan Mathison Turing",
+                "Christopher Collan Morcom",
+                "Max Newman",
+                "Gordon Brown",
+                "Queen Elizabeth II",
+                "Douglas Hofstadter",
+                "Julius Mathison Turing",
+                "Ethel Sara Turing"
+            ],
+            "organizations": [
+                "Government Code and Cypher School (GC&CS)",
+                "National Physical Laboratory",
+                "Computing Machine Laboratory (University of Manchester)",
+                "King's College, Cambridge",
+                "Princeton University",
+                "Bank of England"
+            ],
+            "locations": [
+                "Bletchley Park",
+                "Hut 8",
+                "Maida Vale, London",
+                "Sherborne School",
+                "Guildford",
+                "Chatrapur (India)",
+                "Battle of the Atlantic"
+            ]
+        },
+        "sections": [],
+        "quiz": [
+            {
+                "question": "What fundamental concept, considered a model of a general-purpose computer, did Alan Turing formalize?",
+                "options": [
+                    "The Binary Code",
+                    "The Turing machine",
+                    "The Quantum Algorithm",
+                    "The Stored-Program Architecture"
+                ],
+                "answer": "The Turing machine",
+                "difficulty": "easy",
+                "explanation": "The Turing machine provided the formalization of the concepts of algorithm and computation, establishing Turing as the father of theoretical computer science."
+            },
+            {
+                "question": "During World War II, which specific section at Bletchley Park did Turing lead, focusing on German naval cryptanalysis?",
+                "options": [
+                    "Hut 6",
+                    "Hut 3",
+                    "Hut 8",
+                    "The Admiralty Code Room"
+                ],
+                "answer": "Hut 8",
+                "difficulty": "medium",
+                "explanation": "Turing led Hut 8, the section responsible for breaking German naval ciphers, intelligence that proved critical in engagements like the Battle of the Atlantic."
+            },
+            {
+                "question": "The techniques Turing devised for speeding the breaking of German ciphers included improvements to which pre-war Polish electromechanical machine method?",
+                "options": [
+                    "The Colossus",
+                    "The Enigma machine",
+                    "The Bombe",
+                    "The Lorenz Cipher"
+                ],
+                "answer": "The Bombe",
+                "difficulty": "medium",
+                "explanation": "Turing improved upon the pre-war Polish *bomba* method, an electromechanical machine used to find settings for the Enigma machine."
+            },
+            {
+                "question": "After World War II, Turing worked at the National Physical Laboratory where he designed one of the first plans for a stored-program computer. What was the design named?",
+                "options": [
+                    "Manchester Mark I",
+                    "Automatic Computing Engine (ACE)",
+                    "EDSAC",
+                    "The Universal Machine"
+                ],
+                "answer": "Automatic Computing Engine (ACE)",
+                "difficulty": "medium",
+                "explanation": "The Automatic Computing Engine (ACE) was Turing's design for a stored-program computer developed while he was at the National Physical Laboratory."
+            },
+            {
+                "question": "In what year did British Prime Minister Gordon Brown issue an official public apology for the 'appalling way' Alan Turing was treated?",
+                "options": [
+                    "1954",
+                    "2009",
+                    "2013",
+                    "2017"
+                ],
+                "answer": "2009",
+                "difficulty": "hard",
+                "explanation": "The public apology by Gordon Brown occurred in 2009, following a public campaign. The subsequent royal pardon was granted in 2013."
+            },
+            {
+                "question": "Turing's work in mathematical biology predicted which type of chemical reaction, later observed in the 1960s (e.g., the Belousov\u2013Zhabotinsky reaction)?",
+                "options": [
+                    "Photosynthetic reactions",
+                    "Catalytic chain reactions",
+                    "Athermic reactions",
+                    "Oscillating chemical reactions"
+                ],
+                "answer": "Oscillating chemical reactions",
+                "difficulty": "hard",
+                "explanation": "Turing's paper on the chemical basis of morphogenesis predicted the existence of oscillating chemical reactions."
+            },
+            {
+                "question": "Alan Turing's influential friendship at Sherborne School, cut short by death from bovine tuberculosis, was with whom?",
+                "options": [
+                    "Max Newman",
+                    "Christopher Collan Morcom",
+                    "John Ferrier Turing",
+                    "Edward Waller Stoney"
+                ],
+                "answer": "Christopher Collan Morcom",
+                "difficulty": "easy",
+                "explanation": "Christopher Collan Morcom was Turing's close friend and first love at Sherborne School, whose death profoundly affected Turing."
+            }
+        ],
+        "related_topics": [
+            "Theoretical Computer Science",
+            "Cryptanalysis",
+            "Enigma Machine",
+            "Morphogenesis",
+            "Automatic Computing Engine (ACE)"
+        ],
+        "id": 1
+    }
+]

@@ -1,0 +1,277 @@
+
+--- ERROR ---
+Error: Error calling model 'models/gemini-pro' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+--- ERROR ---
+Error: Error calling model 'models/gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+--- ERROR ---
+Error: Error calling model 'models/gemini-2.0-flash' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 31.230732439s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.0-flash', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '31s'}]}}
+
+--- ERROR ---
+Error: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+--- SUCCESS ---
+Raw: [{'type': 'text', 'text': '```json\n{\n  "summary": "Alan Turing (1912–1954) was an English mathematician and computer scientist widely regarded as the father of theoretical computer science, noted for formalizing the concepts of algorithm and computation with the Turing machine. During World War II, he was a key cryptanalyst at Bletchley Park, leading Hut 8 and devising techniques, including improvements to the Polish bomba, crucial for cracking German Enigma codes. Post-war, he designed the Automatic Computing Engine (ACE) and contributed to mathematical biology. His accomplishments were largely hidden by the Official Secrets Act. In 1952, he was prosecuted for homosexual acts and subjected to chemical castration. He died in 1954, aged 41. He received a posthumous royal pardon in 2013, and his extensive legacy is now honored, including his appearance on the Bank of England £50 note.",\n  "key_entities": {\n    "people": [\n      "Alan Mathison Turing",\n      "Christopher Collan Morcom",\n      "Max Newman",\n      "Gordon Brown",\n      "Queen Elizabeth II",\n      "Julius Mathison Turing",\n      "Ethel Sara Turing",\n      "Douglas Hofstadter",\n      "Albert Einstein"\n    ],\n    "organizations": [\n      "Government Code and Cypher School",\n      "National Physical Laboratory",\n      "King\'s College, Cambridge",\n      "Princeton University",\n      "Indian Civil Service (ICS)",\n      "Bank of England"\n    ],\n    "locations": [\n      "London",\n      "Bletchley Park",\n      "Hut 8",\n      "Battle of the Atlantic",\n      "University of Manchester",\n      "Maida Vale",\n      "Sherborne School"\n    ]\n  },\n  "quiz": [\n    {\n      "question": "Alan Turing is widely considered to be the father of which academic field?",\n      "options": [\n        "Theoretical Physics",\n        "Theoretical Computer Science",\n        "Quantum Cryptography",\n        "Electromechanical Engineering"\n      ],\n      "answer": "Theoretical Computer Science",\n      "difficulty": "easy",\n      "explanation": "The text explicitly credits Turing with providing a formalization of algorithms and computation and states he is \'widely considered to be the father of theoretical computer science.\'"\n    },\n    {\n      "question": "What was the name of the electromechanical machine method, improved by Turing, used to find settings for the Enigma machine during WWII?",\n      "options": [\n        "The Colossus",\n        "The Bombe",\n        "The Ultra",\n        "The Analytical Engine"\n      ],\n      "answer": "The Bombe",\n      "difficulty": "medium",\n      "explanation": "Turing devised techniques for speeding the breaking of German ciphers, including improvements to the pre-war Polish bomba method."\n    },\n    {\n      "question": "After World War II, Turing worked at the National Physical Laboratory designing which pioneering computer concept?",\n      "options": [\n        "Manchester Mark I",\n        "Automatic Computing Engine (ACE)",\n        "EDVAC",\n        "Pilot ACE"\n      ],\n      "answer": "Automatic Computing Engine (ACE)",\n      "difficulty": "medium",\n      "explanation": "At the National Physical Laboratory, Turing designed the Automatic Computing Engine (ACE), one of the first designs for a stored-program computer."\n    },\n    {\n      "question": "In what year did Queen Elizabeth II grant Alan Turing a posthumous pardon?",\n      "options": [\n        "2009",\n        "1999",\n        "2013",\n        "1954"\n      ],\n      "answer": "2013",\n      "difficulty": "easy",\n      "explanation": "Following a campaign and a public apology from Gordon Brown in 2009, Queen Elizabeth II granted a pardon in 2013."\n    },\n    {\n      "question": "What informal term is used to refer to the 2017 UK law that retroactively pardoned men convicted under historical legislation outlawing homosexual acts?",\n      "options": [\n        "The Cryptanalysis Act",\n        "The Enigma Pardon",\n        "The Turing Machine Act",\n        "Alan Turing law"\n      ],\n      "answer": "Alan Turing law",\n      "difficulty": "hard",\n      "explanation": "The term \'Alan Turing law\' is used informally to refer to the 2017 law concerning the retroactive pardoning of men convicted of historical homosexual acts."\n    },\n    {\n      "question": "Turing\'s significant early friendship, which ended tragically and led him to work harder on science and mathematics, was with whom?",\n      "options": [\n        "Max Newman",\n        "Christopher Collan Morcom",\n        "John Ferrier Turing",\n        "Edward Waller Stoney"\n      ],\n      "answer": "Christopher Collan Morcom",\n      "difficulty": "medium",\n      "explanation": "Turing formed a significant friendship with Christopher Collan Morcom, whose death in 1930 caused Turing great sorrow and motivated his subsequent academic focus."\n    },\n    {\n      "question": "Which of the following describes Alan Turing\'s birthplace and immediate family background?",\n      "options": [\n        "Born in Manchester; father was a professor at Cambridge.",\n        "Born in Dublin; mother was from a wealthy London banking family.",\n        "Born in London; father worked for the Indian Civil Service of the British Raj.",\n        "Born in Hastings; parents were retired military officers."\n      ],\n      "answer": "Born in London; father worked for the Indian Civil Service of the British Raj.",\n      "difficulty": "hard",\n      "explanation": "Turing was born in Maida Vale, London, while his father, Julius Mathison Turing, was on leave from his position with the Indian Civil Service (ICS) in British India."\n    }\n  ],\n  "related_topics": [\n    "Turing Machine",\n    "Bletchley Park",\n    "Belousov–Zhabotinsky reaction (Morphogenesis)",\n    "Automatic Computing Engine (ACE)",\n    "Homosexuality laws in the United Kingdom"\n  ]\n}\n```', 'extras': {'signature': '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'}}]
+Cleaned: [{'type': 'text', 'text': '```json\n{\n  "summary": "Alan Turing (1912–1954) was an English mathematician and computer scientist widely regarded as the father of theoretical computer science, noted for formalizing the concepts of algorithm and computation with the Turing machine. During World War II, he was a key cryptanalyst at Bletchley Park, leading Hut 8 and devising techniques, including improvements to the Polish bomba, crucial for cracking German Enigma codes. Post-war, he designed the Automatic Computing Engine (ACE) and contributed to mathematical biology. His accomplishments were largely hidden by the Official Secrets Act. In 1952, he was prosecuted for homosexual acts and subjected to chemical castration. He died in 1954, aged 41. He received a posthumous royal pardon in 2013, and his extensive legacy is now honored, including his appearance on the Bank of England £50 note.",\n  "key_entities": {\n    "people": [\n      "Alan Mathison Turing",\n      "Christopher Collan Morcom",\n      "Max Newman",\n      "Gordon Brown",\n      "Queen Elizabeth II",\n      "Julius Mathison Turing",\n      "Ethel Sara Turing",\n      "Douglas Hofstadter",\n      "Albert Einstein"\n    ],\n    "organizations": [\n      "Government Code and Cypher School",\n      "National Physical Laboratory",\n      "King\'s College, Cambridge",\n      "Princeton University",\n      "Indian Civil Service (ICS)",\n      "Bank of England"\n    ],\n    "locations": [\n      "London",\n      "Bletchley Park",\n      "Hut 8",\n      "Battle of the Atlantic",\n      "University of Manchester",\n      "Maida Vale",\n      "Sherborne School"\n    ]\n  },\n  "quiz": [\n    {\n      "question": "Alan Turing is widely considered to be the father of which academic field?",\n      "options": [\n        "Theoretical Physics",\n        "Theoretical Computer Science",\n        "Quantum Cryptography",\n        "Electromechanical Engineering"\n      ],\n      "answer": "Theoretical Computer Science",\n      "difficulty": "easy",\n      "explanation": "The text explicitly credits Turing with providing a formalization of algorithms and computation and states he is \'widely considered to be the father of theoretical computer science.\'"\n    },\n    {\n      "question": "What was the name of the electromechanical machine method, improved by Turing, used to find settings for the Enigma machine during WWII?",\n      "options": [\n        "The Colossus",\n        "The Bombe",\n        "The Ultra",\n        "The Analytical Engine"\n      ],\n      "answer": "The Bombe",\n      "difficulty": "medium",\n      "explanation": "Turing devised techniques for speeding the breaking of German ciphers, including improvements to the pre-war Polish bomba method."\n    },\n    {\n      "question": "After World War II, Turing worked at the National Physical Laboratory designing which pioneering computer concept?",\n      "options": [\n        "Manchester Mark I",\n        "Automatic Computing Engine (ACE)",\n        "EDVAC",\n        "Pilot ACE"\n      ],\n      "answer": "Automatic Computing Engine (ACE)",\n      "difficulty": "medium",\n      "explanation": "At the National Physical Laboratory, Turing designed the Automatic Computing Engine (ACE), one of the first designs for a stored-program computer."\n    },\n    {\n      "question": "In what year did Queen Elizabeth II grant Alan Turing a posthumous pardon?",\n      "options": [\n        "2009",\n        "1999",\n        "2013",\n        "1954"\n      ],\n      "answer": "2013",\n      "difficulty": "easy",\n      "explanation": "Following a campaign and a public apology from Gordon Brown in 2009, Queen Elizabeth II granted a pardon in 2013."\n    },\n    {\n      "question": "What informal term is used to refer to the 2017 UK law that retroactively pardoned men convicted under historical legislation outlawing homosexual acts?",\n      "options": [\n        "The Cryptanalysis Act",\n        "The Enigma Pardon",\n        "The Turing Machine Act",\n        "Alan Turing law"\n      ],\n      "answer": "Alan Turing law",\n      "difficulty": "hard",\n      "explanation": "The term \'Alan Turing law\' is used informally to refer to the 2017 law concerning the retroactive pardoning of men convicted of historical homosexual acts."\n    },\n    {\n      "question": "Turing\'s significant early friendship, which ended tragically and led him to work harder on science and mathematics, was with whom?",\n      "options": [\n        "Max Newman",\n        "Christopher Collan Morcom",\n        "John Ferrier Turing",\n        "Edward Waller Stoney"\n      ],\n      "answer": "Christopher Collan Morcom",\n      "difficulty": "medium",\n      "explanation": "Turing formed a significant friendship with Christopher Collan Morcom, whose death in 1930 caused Turing great sorrow and motivated his subsequent academic focus."\n    },\n    {\n      "question": "Which of the following describes Alan Turing\'s birthplace and immediate family background?",\n      "options": [\n        "Born in Manchester; father was a professor at Cambridge.",\n        "Born in Dublin; mother was from a wealthy London banking family.",\n        "Born in London; father worked for the Indian Civil Service of the British Raj.",\n        "Born in Hastings; parents were retired military officers."\n      ],\n      "answer": "Born in London; father worked for the Indian Civil Service of the British Raj.",\n      "difficulty": "hard",\n      "explanation": "Turing was born in Maida Vale, London, while his father, Julius Mathison Turing, was on leave from his position with the Indian Civil Service (ICS) in British India."\n    }\n  ],\n  "related_topics": [\n    "Turing Machine",\n    "Bletchley Park",\n    "Belousov–Zhabotinsky reaction (Morphogenesis)",\n    "Automatic Computing Engine (ACE)",\n    "Homosexuality laws in the United Kingdom"\n  ]\n}\n```', 'extras': {'signature': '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'}}]
+
+--- ERROR ---
+Error: 1 validation error for Generation
+text
+  Input should be a valid string [type=string_type, input_value=[{'type': 'text', 'text':...vBQWbRyqhHYD2/qT5yB+'}}], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+Raw output: [{'type': 'text', 'text': '```json\n{\n  "summary": "Alan Turing (1912–1954) was an English mathematician and computer scientist widely regarded as the father of theoretical computer science, noted for formalizing the concepts of algorithm and computation with the Turing machine. During World War II, he was a key cryptanalyst at Bletchley Park, leading Hut 8 and devising techniques, including improvements to the Polish bomba, crucial for cracking German Enigma codes. Post-war, he designed the Automatic Computing Engine (ACE) and contributed to mathematical biology. His accomplishments were largely hidden by the Official Secrets Act. In 1952, he was prosecuted for homosexual acts and subjected to chemical castration. He died in 1954, aged 41. He received a posthumous royal pardon in 2013, and his extensive legacy is now honored, including his appearance on the Bank of England £50 note.",\n  "key_entities": {\n    "people": [\n      "Alan Mathison Turing",\n      "Christopher Collan Morcom",\n      "Max Newman",\n      "Gordon Brown",\n      "Queen Elizabeth II",\n      "Julius Mathison Turing",\n      "Ethel Sara Turing",\n      "Douglas Hofstadter",\n      "Albert Einstein"\n    ],\n    "organizations": [\n      "Government Code and Cypher School",\n      "National Physical Laboratory",\n      "King\'s College, Cambridge",\n      "Princeton University",\n      "Indian Civil Service (ICS)",\n      "Bank of England"\n    ],\n    "locations": [\n      "London",\n      "Bletchley Park",\n      "Hut 8",\n      "Battle of the Atlantic",\n      "University of Manchester",\n      "Maida Vale",\n      "Sherborne School"\n    ]\n  },\n  "quiz": [\n    {\n      "question": "Alan Turing is widely considered to be the father of which academic field?",\n      "options": [\n        "Theoretical Physics",\n        "Theoretical Computer Science",\n        "Quantum Cryptography",\n        "Electromechanical Engineering"\n      ],\n      "answer": "Theoretical Computer Science",\n      "difficulty": "easy",\n      "explanation": "The text explicitly credits Turing with providing a formalization of algorithms and computation and states he is \'widely considered to be the father of theoretical computer science.\'"\n    },\n    {\n      "question": "What was the name of the electromechanical machine method, improved by Turing, used to find settings for the Enigma machine during WWII?",\n      "options": [\n        "The Colossus",\n        "The Bombe",\n        "The Ultra",\n        "The Analytical Engine"\n      ],\n      "answer": "The Bombe",\n      "difficulty": "medium",\n      "explanation": "Turing devised techniques for speeding the breaking of German ciphers, including improvements to the pre-war Polish bomba method."\n    },\n    {\n      "question": "After World War II, Turing worked at the National Physical Laboratory designing which pioneering computer concept?",\n      "options": [\n        "Manchester Mark I",\n        "Automatic Computing Engine (ACE)",\n        "EDVAC",\n        "Pilot ACE"\n      ],\n      "answer": "Automatic Computing Engine (ACE)",\n      "difficulty": "medium",\n      "explanation": "At the National Physical Laboratory, Turing designed the Automatic Computing Engine (ACE), one of the first designs for a stored-program computer."\n    },\n    {\n      "question": "In what year did Queen Elizabeth II grant Alan Turing a posthumous pardon?",\n      "options": [\n        "2009",\n        "1999",\n        "2013",\n        "1954"\n      ],\n      "answer": "2013",\n      "difficulty": "easy",\n      "explanation": "Following a campaign and a public apology from Gordon Brown in 2009, Queen Elizabeth II granted a pardon in 2013."\n    },\n    {\n      "question": "What informal term is used to refer to the 2017 UK law that retroactively pardoned men convicted under historical legislation outlawing homosexual acts?",\n      "options": [\n        "The Cryptanalysis Act",\n        "The Enigma Pardon",\n        "The Turing Machine Act",\n        "Alan Turing law"\n      ],\n      "answer": "Alan Turing law",\n      "difficulty": "hard",\n      "explanation": "The term \'Alan Turing law\' is used informally to refer to the 2017 law concerning the retroactive pardoning of men convicted of historical homosexual acts."\n    },\n    {\n      "question": "Turing\'s significant early friendship, which ended tragically and led him to work harder on science and mathematics, was with whom?",\n      "options": [\n        "Max Newman",\n        "Christopher Collan Morcom",\n        "John Ferrier Turing",\n        "Edward Waller Stoney"\n      ],\n      "answer": "Christopher Collan Morcom",\n      "difficulty": "medium",\n      "explanation": "Turing formed a significant friendship with Christopher Collan Morcom, whose death in 1930 caused Turing great sorrow and motivated his subsequent academic focus."\n    },\n    {\n      "question": "Which of the following describes Alan Turing\'s birthplace and immediate family background?",\n      "options": [\n        "Born in Manchester; father was a professor at Cambridge.",\n        "Born in Dublin; mother was from a wealthy London banking family.",\n        "Born in London; father worked for the Indian Civil Service of the British Raj.",\n        "Born in Hastings; parents were retired military officers."\n      ],\n      "answer": "Born in London; father worked for the Indian Civil Service of the British Raj.",\n      "difficulty": "hard",\n      "explanation": "Turing was born in Maida Vale, London, while his father, Julius Mathison Turing, was on leave from his position with the Indian Civil Service (ICS) in British India."\n    }\n  ],\n  "related_topics": [\n    "Turing Machine",\n    "Bletchley Park",\n    "Belousov–Zhabotinsky reaction (Morphogenesis)",\n    "Automatic Computing Engine (ACE)",\n    "Homosexuality laws in the United Kingdom"\n  ]\n}\n```', 'extras': {'signature': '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'}}]
+
+--- SUCCESS ---
+Raw: ```json
+{
+  "summary": "Alan Turing (1912–1954) was an English mathematician and the father of theoretical computer science, noted for formalizing computation with the Turing machine. During World War II, he was a pivotal cryptanalyst at Bletchley Park, leading Hut 8 and improving the Polish bomba technique to break German naval ciphers, contributing significantly to the Allied victory. Post-war, he designed the Automatic Computing Engine (ACE) and pioneered work in mathematical biology, predicting oscillating chemical reactions. Despite his achievements, his life ended tragically following his 1952 prosecution for homosexual acts. His legacy, initially obscured by secrecy, is now celebrated, marked by a 2013 royal pardon and his portrait on the Bank of England \u00a350 note.",
+  "key_entities": {
+    "people": [
+      "Alan Mathison Turing",
+      "Christopher Collan Morcom",
+      "Max Newman",
+      "Gordon Brown",
+      "Queen Elizabeth II",
+      "Douglas Hofstadter",
+      "Julius Mathison Turing",
+      "Ethel Sara Turing"
+    ],
+    "organizations": [
+      "Government Code and Cypher School (GC&CS)",
+      "National Physical Laboratory",
+      "Computing Machine Laboratory (University of Manchester)",
+      "King's College, Cambridge",
+      "Princeton University",
+      "Bank of England"
+    ],
+    "locations": [
+      "Bletchley Park",
+      "Hut 8",
+      "Maida Vale, London",
+      "Sherborne School",
+      "Guildford",
+      "Chatrapur (India)",
+      "Battle of the Atlantic"
+    ]
+  },
+  "quiz": [
+    {
+      "question": "What fundamental concept, considered a model of a general-purpose computer, did Alan Turing formalize?",
+      "options": [
+        "The Binary Code",
+        "The Turing machine",
+        "The Quantum Algorithm",
+        "The Stored-Program Architecture"
+      ],
+      "answer": "The Turing machine",
+      "difficulty": "easy",
+      "explanation": "The Turing machine provided the formalization of the concepts of algorithm and computation, establishing Turing as the father of theoretical computer science."
+    },
+    {
+      "question": "During World War II, which specific section at Bletchley Park did Turing lead, focusing on German naval cryptanalysis?",
+      "options": [
+        "Hut 6",
+        "Hut 3",
+        "Hut 8",
+        "The Admiralty Code Room"
+      ],
+      "answer": "Hut 8",
+      "difficulty": "medium",
+      "explanation": "Turing led Hut 8, the section responsible for breaking German naval ciphers, intelligence that proved critical in engagements like the Battle of the Atlantic."
+    },
+    {
+      "question": "The techniques Turing devised for speeding the breaking of German ciphers included improvements to which pre-war Polish electromechanical machine method?",
+      "options": [
+        "The Colossus",
+        "The Enigma machine",
+        "The Bombe",
+        "The Lorenz Cipher"
+      ],
+      "answer": "The Bombe",
+      "difficulty": "medium",
+      "explanation": "Turing improved upon the pre-war Polish *bomba* method, an electromechanical machine used to find settings for the Enigma machine."
+    },
+    {
+      "question": "After World War II, Turing worked at the National Physical Laboratory where he designed one of the first plans for a stored-program computer. What was the design named?",
+      "options": [
+        "Manchester Mark I",
+        "Automatic Computing Engine (ACE)",
+        "EDSAC",
+        "The Universal Machine"
+      ],
+      "answer": "Automatic Computing Engine (ACE)",
+      "difficulty": "medium",
+      "explanation": "The Automatic Computing Engine (ACE) was Turing's design for a stored-program computer developed while he was at the National Physical Laboratory."
+    },
+    {
+      "question": "In what year did British Prime Minister Gordon Brown issue an official public apology for the 'appalling way' Alan Turing was treated?",
+      "options": [
+        "1954",
+        "2009",
+        "2013",
+        "2017"
+      ],
+      "answer": "2009",
+      "difficulty": "hard",
+      "explanation": "The public apology by Gordon Brown occurred in 2009, following a public campaign. The subsequent royal pardon was granted in 2013."
+    },
+    {
+      "question": "Turing's work in mathematical biology predicted which type of chemical reaction, later observed in the 1960s (e.g., the Belousov–Zhabotinsky reaction)?",
+      "options": [
+        "Photosynthetic reactions",
+        "Catalytic chain reactions",
+        "Athermic reactions",
+        "Oscillating chemical reactions"
+      ],
+      "answer": "Oscillating chemical reactions",
+      "difficulty": "hard",
+      "explanation": "Turing's paper on the chemical basis of morphogenesis predicted the existence of oscillating chemical reactions."
+    },
+    {
+      "question": "Alan Turing's influential friendship at Sherborne School, cut short by death from bovine tuberculosis, was with whom?",
+      "options": [
+        "Max Newman",
+        "Christopher Collan Morcom",
+        "John Ferrier Turing",
+        "Edward Waller Stoney"
+      ],
+      "answer": "Christopher Collan Morcom",
+      "difficulty": "easy",
+      "explanation": "Christopher Collan Morcom was Turing's close friend and first love at Sherborne School, whose death profoundly affected Turing."
+    }
+  ],
+  "related_topics": [
+    "Theoretical Computer Science",
+    "Cryptanalysis",
+    "Enigma Machine",
+    "Morphogenesis",
+    "Automatic Computing Engine (ACE)"
+  ]
+}
+```
+Cleaned: {
+  "summary": "Alan Turing (1912–1954) was an English mathematician and the father of theoretical computer science, noted for formalizing computation with the Turing machine. During World War II, he was a pivotal cryptanalyst at Bletchley Park, leading Hut 8 and improving the Polish bomba technique to break German naval ciphers, contributing significantly to the Allied victory. Post-war, he designed the Automatic Computing Engine (ACE) and pioneered work in mathematical biology, predicting oscillating chemical reactions. Despite his achievements, his life ended tragically following his 1952 prosecution for homosexual acts. His legacy, initially obscured by secrecy, is now celebrated, marked by a 2013 royal pardon and his portrait on the Bank of England \u00a350 note.",
+  "key_entities": {
+    "people": [
+      "Alan Mathison Turing",
+      "Christopher Collan Morcom",
+      "Max Newman",
+      "Gordon Brown",
+      "Queen Elizabeth II",
+      "Douglas Hofstadter",
+      "Julius Mathison Turing",
+      "Ethel Sara Turing"
+    ],
+    "organizations": [
+      "Government Code and Cypher School (GC&CS)",
+      "National Physical Laboratory",
+      "Computing Machine Laboratory (University of Manchester)",
+      "King's College, Cambridge",
+      "Princeton University",
+      "Bank of England"
+    ],
+    "locations": [
+      "Bletchley Park",
+      "Hut 8",
+      "Maida Vale, London",
+      "Sherborne School",
+      "Guildford",
+      "Chatrapur (India)",
+      "Battle of the Atlantic"
+    ]
+  },
+  "quiz": [
+    {
+      "question": "What fundamental concept, considered a model of a general-purpose computer, did Alan Turing formalize?",
+      "options": [
+        "The Binary Code",
+        "The Turing machine",
+        "The Quantum Algorithm",
+        "The Stored-Program Architecture"
+      ],
+      "answer": "The Turing machine",
+      "difficulty": "easy",
+      "explanation": "The Turing machine provided the formalization of the concepts of algorithm and computation, establishing Turing as the father of theoretical computer science."
+    },
+    {
+      "question": "During World War II, which specific section at Bletchley Park did Turing lead, focusing on German naval cryptanalysis?",
+      "options": [
+        "Hut 6",
+        "Hut 3",
+        "Hut 8",
+        "The Admiralty Code Room"
+      ],
+      "answer": "Hut 8",
+      "difficulty": "medium",
+      "explanation": "Turing led Hut 8, the section responsible for breaking German naval ciphers, intelligence that proved critical in engagements like the Battle of the Atlantic."
+    },
+    {
+      "question": "The techniques Turing devised for speeding the breaking of German ciphers included improvements to which pre-war Polish electromechanical machine method?",
+      "options": [
+        "The Colossus",
+        "The Enigma machine",
+        "The Bombe",
+        "The Lorenz Cipher"
+      ],
+      "answer": "The Bombe",
+      "difficulty": "medium",
+      "explanation": "Turing improved upon the pre-war Polish *bomba* method, an electromechanical machine used to find settings for the Enigma machine."
+    },
+    {
+      "question": "After World War II, Turing worked at the National Physical Laboratory where he designed one of the first plans for a stored-program computer. What was the design named?",
+      "options": [
+        "Manchester Mark I",
+        "Automatic Computing Engine (ACE)",
+        "EDSAC",
+        "The Universal Machine"
+      ],
+      "answer": "Automatic Computing Engine (ACE)",
+      "difficulty": "medium",
+      "explanation": "The Automatic Computing Engine (ACE) was Turing's design for a stored-program computer developed while he was at the National Physical Laboratory."
+    },
+    {
+      "question": "In what year did British Prime Minister Gordon Brown issue an official public apology for the 'appalling way' Alan Turing was treated?",
+      "options": [
+        "1954",
+        "2009",
+        "2013",
+        "2017"
+      ],
+      "answer": "2009",
+      "difficulty": "hard",
+      "explanation": "The public apology by Gordon Brown occurred in 2009, following a public campaign. The subsequent royal pardon was granted in 2013."
+    },
+    {
+      "question": "Turing's work in mathematical biology predicted which type of chemical reaction, later observed in the 1960s (e.g., the Belousov–Zhabotinsky reaction)?",
+      "options": [
+        "Photosynthetic reactions",
+        "Catalytic chain reactions",
+        "Athermic reactions",
+        "Oscillating chemical reactions"
+      ],
+      "answer": "Oscillating chemical reactions",
+      "difficulty": "hard",
+      "explanation": "Turing's paper on the chemical basis of morphogenesis predicted the existence of oscillating chemical reactions."
+    },
+    {
+      "question": "Alan Turing's influential friendship at Sherborne School, cut short by death from bovine tuberculosis, was with whom?",
+      "options": [
+        "Max Newman",
+        "Christopher Collan Morcom",
+        "John Ferrier Turing",
+        "Edward Waller Stoney"
+      ],
+      "answer": "Christopher Collan Morcom",
+      "difficulty": "easy",
+      "explanation": "Christopher Collan Morcom was Turing's close friend and first love at Sherborne School, whose death profoundly affected Turing."
+    }
+  ],
+  "related_topics": [
+    "Theoretical Computer Science",
+    "Cryptanalysis",
+    "Enigma Machine",
+    "Morphogenesis",
+    "Automatic Computing Engine (ACE)"
+  ]
+}

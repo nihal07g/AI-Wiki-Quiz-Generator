@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+beautifulsoup4
+requests
+python-dotenv
+langchain
+langchain-google-genai
+pydantic
+pydantic-settings
+python-multipart
+google-generativeai
+python-decouple
